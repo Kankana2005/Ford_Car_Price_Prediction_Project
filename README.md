@@ -1,4 +1,4 @@
-# Ford Car Price Prediction 🚗
+# Ford Car Price Prediction 
 
 ## Overview
 This project predicts Ford car prices using Machine Learning. The model is trained on vehicle features such as model, year, mileage, transmission, fuel type, tax, MPG, and engine size.
@@ -39,11 +39,9 @@ This project predicts Ford car prices using Machine Learning. The model is train
 6. Train a Linear Regression model.
 7. Evaluate model performance.
 
-## Results
-The model predicts Ford car prices based on vehicle specifications and demonstrates the impact of different encoding techniques on model performance.
-
+   
 ## Author
 **Kankana Ghosh**  
 ECE, UVCE Bengaluru
 
-⭐ Feel free to fork this repository and explore different machine learning models for improved prediction accuracy.
+Feel free to fork this repository and explore different machine learning models for improved prediction accuracy.
